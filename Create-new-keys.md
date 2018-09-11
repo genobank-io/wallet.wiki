@@ -12,4 +12,4 @@ now you can click it and this will take you to a new page where you will be aske
 
 The encryptation of the private key is made to secure it when you are using it in the wallet.
 
-Finally you will be able to see the main page where you can manage [export your keys](https://github.com/Prescrypto/wallet/wiki/Export-Keys) or [manage your genomics](https://github.com/Prescrypto/wallet/wiki/Create-a-new-genomic).
+Finally you will be able to see the main page where you can manage [export your keys](https://github.com/genobank-io/wallet/wiki/Export-Keys) or [manage your genomics](https://github.com/genobank-io/wallet/wiki/Create-a-new-genomic).
